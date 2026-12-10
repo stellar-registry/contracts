@@ -1746,18 +1746,18 @@ dependencies = [
 
 [[package]]
 name = "stellar-registry"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9a6ef5b2abed78ae92d9f5f6481c87f7d7c20bebdfe759c9d18d27a3b0daa92a"
+checksum = "4f8e65bc852910b05ec8b475f1c25af38170a7a95c8696c039f931f203d7c4fb"
 dependencies = [
  "stellar-registry-macro",
 ]
 
 [[package]]
 name = "stellar-registry-macro"
-version = "0.1.4"
+version = "0.1.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "97e50129dd0615302ff31a0ad0f4d86d75a9e25a66b07ae8cd33d63b000bc314"
+checksum = "68821a0dc2434caa9a94efe14a179ae1b6960b3177e7617ef77e323961f0bb72"
 dependencies = [
  "proc-macro2",
  "quote",
