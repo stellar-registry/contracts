@@ -47,7 +47,7 @@ It separates **Wasm publication** (reusable code), **contract deployment**
 ## Building
 
 Contracts build with the size-optimized `release` profile. `just build` runs
-`stellar scaffold build`, which stages the Wasm in `target/stellar/local/`:
+`stellar contract build`, which stages the Wasm in `target/stellar/local/`:
 
 ```bash
 just build
